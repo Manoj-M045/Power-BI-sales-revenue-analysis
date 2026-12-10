@@ -34,7 +34,3 @@ The dashboard provides insights into sales performance, profitability, customer 
 
 ## Project Files
 The Power BI project file (`.pbix`) and dashboard screenshot are included in this repository.
-
----
-
-**This project marks the beginning of my Power BI and Data Analytics learning journey.**
